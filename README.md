@@ -1,38 +1,16 @@
 <h1 align="center">Ecommerce made with Node.js - MVC</h1>
 
-<p align="center">	
-   <a href="https://www.linkedin.com/in/rafael-goulartb/">
-      <img alt="Rafael Goulart" src="https://img.shields.io/badge/-RafaelGoulartB-03B0E8?style=flat&logo=Linkedin&logoColor=white" />
-   </a>
-  <a href="https://github.com/RafaelGoulartB/nodejs-ecommerce#readme">
-    <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-03B0E8.svg" target="_blank" />
-  </a>
-  <a href="https://github.com/RafaelGoulartB/nodejs-ecommerce/graphs/commit-activity">
-    <img alt="Maintenance" src="https://img.shields.io/badge/Maintained%3F-yes-03B0E8.svg" target="_blank" />
-  </a>
-  <a href="https://github.com/RafaelGoulartB/nodejs-ecommerce/blob/master/LICENSE">
-    <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-03B0E8.svg" target="_blank" />
-  </a>
-  <img alt="GitHub Pull Requests" src="https://img.shields.io/github/issues-pr/RafaelGoulartB/nodejs-ecommerce?color=03B0E8" />
-  <img alt="GitHub Contributors" src="https://img.shields.io/github/contributors/RafaelGoulartB/nodejs-ecommerce?color=03B0E8" />
-  <img alt="" src="https://img.shields.io/github/repo-size/RafaelGoulartB/nodejs-ecommerce?color=03B0E8" />
-</p>
-
 > Ecommerce made with Node.js - MVC
-
 
 <div align="center">
   <sub>The ecommerce project. Built with ❤︎ by
-    <a href="https://github.com/RafaelGoulartB">Rafael Goulart</a> and
-    <a href="https://github.com/RafaelGoulartB/nodejs-ecommerce/graphs/contributors">
-      contributors
-    </a>
+    <a href="https://github.com/miguelo1025">Miguel Orta</a>
   </sub>
 </div>
 
 <br />
 <div align="center">
-  <img src="https://github.com/RafaelGoulartB/Ecommerce-Quantum/blob/master/Ecommerce.jpg" width="720">
+  <img src="https://github.com/miguelo1025/nodejs-ecommerce/blob/main/Ecommerce.jpg" width="720">
 </div>
 
 ---
@@ -95,14 +73,14 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 # :bug: Issues
 
-Feel free to **file a new issue** with a respective title and description on the the [NodeJS Ecommerce](https://github.com/RafaelGoulartB/nodejs-ecommerce/issues) repository. If you already found a solution to your problem, **i would love to review your pull request**!
+Feel free to **file a new issue** with a respective title and description on the the [NodeJS Ecommerce](https://github.com/miguelo1025/nodejs-ecommerce/issues) repository. If you already found a solution to your problem, **i would love to review your pull request**!
 
 # :tada: Contributing
 First of all, thank you for being interested in helping out, your time is always appreciated in every way. :100:
 
 Here's some tips:
 
-* Check the [issues page](https://github.com/RafaelGoulartB/nodejs-ecommerce/issues) for already opened issues (or maybe even closed ones) that might already address your question/bug/feature request.
+* Check the [issues page](https://github.com/miguelo1025/nodejs-ecommerce/issues) for already opened issues (or maybe even closed ones) that might already address your question/bug/feature request.
 * Feature requests are welcomed! Provide some details on why it would be helpful for you and others, explain how you're using bull-board and if possible even some screenshots if you are willing to mock something!
 
 Check out the [contributing](./CONTRIBUTING.md) page to see the best places to file issues, start discussions and begin contributing.
@@ -112,4 +90,4 @@ Check out the [contributing](./CONTRIBUTING.md) page to see the best places to f
 Released in 2020.
 This project is under the [MIT license](./LICENSE).
 
-Made with love by [RafaelGoulartB](https://github.com/RafaelGoulartB) 🚀
+Made with love by [Miguelo1025](https://github.com/miguelo1025) 🚀
